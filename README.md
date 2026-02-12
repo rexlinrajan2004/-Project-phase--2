@@ -1,6 +1,4 @@
-# -Project-phase--2
-
-### CNN and Transformer Fusion System for Pulmonary Diagnosis
+# CNN and Transformer Fusion System for Pulmonary Diagnosis
 
 ### Title of the Project
 
@@ -64,6 +62,7 @@ Secure storage and handling of medical image data
 ### Output
 
 Output 1: Classification report
+
 <img width="294" height="176" alt="Screenshot 2026-02-12 001650" src="https://github.com/user-attachments/assets/88b92cc2-e0f5-49b8-a336-15f3998b2a9a" />
 
 Output 2:Accuracy
